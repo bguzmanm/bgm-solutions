@@ -24,4 +24,29 @@
   <lastmod>2026-09-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
+<url>
+  <loc>https://bgm-solutions.cl/productos/</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://bgm-solutions.cl/productos/gestorpro/</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://bgm-solutions.cl/productos/gestorpro/privacidad/</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://bgm-solutions.cl/productos/gestorpro/eliminar-cuenta/</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://bgm-solutions.cl/productos/gestorpro/terminos/</loc>
+  <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
 </urlset>

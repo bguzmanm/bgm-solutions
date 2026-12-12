@@ -1,0 +1,281 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import Footer from "../../../components/Footer.astro";
+import ScrollTop from "../../../components/ScrollTop.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+
+const lastUpdated = "12 de diciembre de 2026";
+---
+
+<Layout
+    title="Términos y Condiciones - GestorPro | BGM Solutions"
+    description="Términos y Condiciones de uso de GestorPro, aplicación móvil desarrollada por BGM Solutions. Información sobre licencia, suscripciones, responsabilidades y legislación aplicable."
+>
+    <header class="legal-hero">
+        <div class="container">
+            <Breadcrumbs items={[
+                { label: "Productos", href: "/productos" },
+                { label: "GestorPro", href: "/productos/gestorpro" },
+                { label: "Términos" },
+            ]} />
+            <p class="term-eyebrow"><span class="term-prompt">$</span> gestorpro/terminos</p>
+            <h1>Términos y Condiciones de Uso</h1>
+            <p class="legal-lead">
+                Estos términos regulan el uso de la aplicación móvil <strong>GestorPro</strong>, desarrollada y operada por
+                <strong>BGM Solutions</strong>. Al descargar o usar la aplicación, aceptas estos términos.
+            </p>
+            <div class="legal-meta">
+                <span class="legal-meta-item"><i class="fas fa-calendar" aria-hidden="true"></i> Última actualización: {lastUpdated}</span>
+                <span class="legal-meta-item"><i class="fas fa-globe" aria-hidden="true"></i> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container legal-layout">
+            <aside class="legal-toc" aria-label="Índice de contenidos">
+                <p class="legal-toc-title">Contenido</p>
+                <nav>
+                    <a href="#aceptacion">1. Aceptación</a>
+                    <a href="#servicio">2. Descripción del servicio</a>
+                    <a href="#cuenta">3. Cuenta de usuario</a>
+                    <a href="#licencia">4. Licencia de uso</a>
+                    <a href="#planes">5. Planes y suscripciones</a>
+                    <a href="#renovacion">6. Renovación y cancelación</a>
+                    <a href="#uso">7. Uso aceptable</a>
+                    <a href="#responsabilidad-usuario">8. Responsabilidad del usuario</a>
+                    <a href="#propiedad">9. Propiedad intelectual</a>
+                    <a href="#disponibilidad">10. Disponibilidad y cambios</a>
+                    <a href="#limitacion">11. Limitación de responsabilidad</a>
+                    <a href="#terminacion">12. Terminación</a>
+                    <a href="#ley">13. Legislación aplicable</a>
+                    <a href="#contacto">14. Contacto</a>
+                </nav>
+            </aside>
+
+            <article class="legal-content">
+                <div class="legal-notice">
+                    <i class="fas fa-circle-info" aria-hidden="true"></i>
+                    <p>
+                        <strong>GestorPro</strong> es un producto de <strong>BGM Solutions</strong>
+                        (<a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a>). Si no estás de acuerdo con estos términos,
+                        no utilices la aplicación.
+                    </p>
+                </div>
+
+                <section id="aceptacion" class="legal-section">
+                    <h2>1. Aceptación de los términos</h2>
+                    <p>
+                        Al crear una cuenta, acceder o utilizar GestorPro, declaras que has leído y aceptado estos Términos y Condiciones
+                        y nuestra <a href="/productos/gestorpro/privacidad">Política de Privacidad</a>.
+                    </p>
+                </section>
+
+                <section id="servicio" class="legal-section">
+                    <h2>2. Descripción del servicio</h2>
+                    <p>
+                        GestorPro es una aplicación móvil orientada a técnicos y prestadores de servicios independientes que permite,
+                        entre otras funciones:
+                    </p>
+                    <ul>
+                        <li>Crear y gestionar cotizaciones y generar documentos PDF.</li>
+                        <li>Registrar clientes y datos de contacto asociados a los servicios.</li>
+                        <li>Agendar visitas y gestionar recordatorios.</li>
+                        <li>Llevar un control básico de caja (montos por cobrar y cobrados).</li>
+                        <li>Personalizar un perfil comercial (logo, datos de contacto y datos bancarios para estampar en cotizaciones).</li>
+                    </ul>
+                    <p>Las funcionalidades disponibles pueden variar según el plan contratado y la plataforma.</p>
+                </section>
+
+                <section id="cuenta" class="legal-section">
+                    <h2>3. Cuenta de usuario</h2>
+                    <ul>
+                        <li>Para usar GestorPro debes crear una cuenta con información veraz y actualizada.</li>
+                        <li>Eres responsable de mantener la confidencialidad de tus credenciales y de toda actividad realizada desde tu cuenta.</li>
+                        <li>Debes notificarnos ante cualquier uso no autorizado de tu cuenta a <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a>.</li>
+                        <li>El uso de la aplicación está destinado a personas mayores de 18 años.</li>
+                    </ul>
+                </section>
+
+                <section id="licencia" class="legal-section">
+                    <h2>4. Licencia de uso</h2>
+                    <p>
+                        BGM Solutions otorga al usuario una licencia limitada, personal, no exclusiva, no transferible y revocable para
+                        usar GestorPro conforme a estos términos y a las reglas de la tienda desde la cual se descargó la aplicación.
+                    </p>
+                    <p>No está permitido copiar, modificar, distribuir, vender, sublicenciar, realizar ingeniería inversa ni intentar extraer el código fuente de la aplicación, salvo en los casos permitidos por la ley.</p>
+                </section>
+
+                <section id="planes" class="legal-section">
+                    <h2>5. Planes, precios y suscripciones</h2>
+                    <p>GestorPro ofrece planes gratuitos y planes pagos. Los precios de referencia informados son:</p>
+                    <ul>
+                        <li><strong>Plan Básico (Gratis):</strong> hasta 5 cotizaciones y funcionalidades base.</li>
+                        <li><strong>Pro Mensual:</strong> $12.990 CLP por mes (renovación automática).</li>
+                        <li><strong>Pro Trimestral:</strong> $29.990 CLP por 3 meses (renovación automática).</li>
+                    </ul>
+                    <p>
+                        Los precios pueden variar según país, plataforma, impuestos aplicables o promociones. El precio vigente y aplicable
+                        será el mostrado en <strong>Google Play</strong> o en el <strong>App Store</strong> al momento de la compra.
+                    </p>
+                    <p>
+                        Los pagos y la gestión de suscripciones son procesados por <strong>Google Play Billing</strong> (Android) o
+                        <strong>Apple In-App Purchase</strong> (iOS), pudiendo utilizarse <strong>RevenueCat</strong> como infraestructura técnica
+                        de gestión de suscripciones. BGM Solutions no almacena datos de tarjetas.
+                    </p>
+                </section>
+
+                <section id="renovacion" class="legal-section">
+                    <h2>6. Renovación automática y cancelación</h2>
+                    <ul>
+                        <li>Las suscripciones pagadas se <strong>renuevan automáticamente</strong> al final de cada período (mensual o trimestral), salvo que se cancelen antes de la fecha de renovación.</li>
+                        <li>La cancelación se realiza desde la cuenta de la tienda correspondiente (<strong>Google Play</strong> o <strong>App Store</strong>), no desde BGM Solutions.</li>
+                        <li>La cancelación evita futuros cobros, pero no genera reembolsos retroactivos por períodos ya pagados, salvo lo dispuesto por la política de la tienda o la ley aplicable.</li>
+                        <li>Si cancelas, mantendrás el acceso a las funciones del plan pagado hasta el término del período ya contratado.</li>
+                        <li>Eliminar la cuenta de GestorPro no cancela automáticamente la suscripción en la tienda; debes cancelarla por separado.</li>
+                    </ul>
+                </section>
+
+                <section id="uso" class="legal-section">
+                    <h2>7. Uso aceptable</h2>
+                    <p>Te comprometes a no utilizar GestorPro para:</p>
+                    <ul>
+                        <li>Actividades ilegales, fraudulentas o que infrinjan derechos de terceros.</li>
+                        <li>Enviar spam, comunicaciones no solicitadas o contenido abusivo.</li>
+                        <li>Intentar acceder sin autorización a cuentas, sistemas o datos de otros usuarios.</li>
+                        <li>Interferir con el funcionamiento, seguridad o disponibilidad del servicio.</li>
+                        <li>Cargar malware o contenido dañino.</li>
+                    </ul>
+                </section>
+
+                <section id="responsabilidad-usuario" class="legal-section">
+                    <h2>8. Responsabilidad del usuario sobre sus datos y cotizaciones</h2>
+                    <p>
+                        El usuario es el único responsable de la información que ingresa en GestorPro, incluyendo datos de sus clientes,
+                        descripciones de servicios, precios, montos, condiciones comerciales y datos bancarios incluidos en cotizaciones.
+                    </p>
+                    <ul>
+                        <li>GestorPro es una herramienta de apoyo a la gestión; <strong>no constituye asesoría legal, contable ni tributaria</strong>.</li>
+                        <li>El usuario es responsable de verificar la exactitud de las cotizaciones, montos, impuestos y condiciones que emita.</li>
+                        <li>El usuario debe contar con las autorizaciones necesarias para registrar datos de sus propios clientes en la aplicación.</li>
+                        <li>BGM Solutions no es parte de la relación comercial entre el usuario y sus clientes.</li>
+                    </ul>
+                </section>
+
+                <section id="propiedad" class="legal-section">
+                    <h2>9. Propiedad intelectual</h2>
+                    <p>
+                        GestorPro, su marca, diseño, código, textos y elementos gráficos son propiedad de BGM Solutions o de sus respectivos titulares,
+                        y están protegidos por la normativa aplicable.
+                    </p>
+                    <p>
+                        Los datos y contenidos que ingreses en la aplicación (por ejemplo, información de clientes o cotizaciones) siguen siendo tuyos.
+                        Nos otorgas una licencia limitada para procesarlos únicamente con el fin de operar el servicio.
+                    </p>
+                </section>
+
+                <section id="disponibilidad" class="legal-section">
+                    <h2>10. Disponibilidad y cambios del servicio</h2>
+                    <p>
+                        Trabajamos para mantener GestorPro disponible y funcionando correctamente, pero no garantizamos que el servicio sea ininterrumpido
+                        o libre de errores. Podemos actualizar, modificar o discontinuar funciones por motivos técnicos, de seguridad o de mejora del producto.
+                    </p>
+                </section>
+
+                <section id="limitacion" class="legal-section">
+                    <h2>11. Limitación de responsabilidad</h2>
+                    <p>
+                        En la máxima medida permitida por la ley aplicable, BGM Solutions no será responsable por daños indirectos, incidentales,
+                        pérdida de datos, pérdida de beneficios o lucro cesante derivados del uso o imposibilidad de uso de la aplicación.
+                    </p>
+                    <p>
+                        Nada en estos términos limita los derechos irrenunciables que te reconozca la legislación chilena aplicable, incluyendo
+                        la Ley N° 19.496 sobre Protección de los Derechos de los Consumidores cuando corresponda.
+                    </p>
+                </section>
+
+                <section id="terminacion" class="legal-section">
+                    <h2>12. Suspensión y terminación</h2>
+                    <p>
+                        Podemos suspender o terminar el acceso a la aplicación si detectamos un uso que infrinja estos términos, la ley o que ponga en riesgo
+                        la seguridad del servicio. El usuario puede dejar de usar la aplicación y solicitar la eliminación de su cuenta en cualquier momento
+                        siguiendo las instrucciones de <a href="/productos/gestorpro/eliminar-cuenta">eliminación de cuenta y datos</a>.
+                    </p>
+                </section>
+
+                <section id="ley" class="legal-section">
+                    <h2>13. Legislación aplicable</h2>
+                    <p>
+                        Estos términos se rigen por las leyes de la <strong>República de Chile</strong>. Cualquier controversia será sometida
+                        a los tribunales competentes de Chile, sin perjuicio de los derechos que la ley otorgue al consumidor.
+                    </p>
+                </section>
+
+                <section id="contacto" class="legal-section">
+                    <h2>14. Contacto</h2>
+                    <p>Para consultas sobre estos Términos y Condiciones, puedes contactarnos en:</p>
+                    <ul>
+                        <li><strong>Correo:</strong> <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a></li>
+                        <li><strong>Responsable:</strong> BGM Solutions</li>
+                        <li><strong>Sitio web:</strong> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></li>
+                    </ul>
+                </section>
+            </article>
+        </div>
+    </section>
+
+    <Footer />
+    <ScrollTop />
+</Layout>
+
+<style>
+    .legal-hero {
+        width: 100%;
+        padding: 88px 0 56px;
+        background:
+            linear-gradient(rgba(9, 12, 16, 0.94), rgba(9, 12, 16, 0.98)),
+            radial-gradient(circle at 75% 20%, rgba(0, 212, 255, 0.1), transparent 45%);
+        border-bottom: 1px solid var(--card-border);
+    }
+    .legal-hero h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0 0 16px; color: #fff; }
+    .legal-lead { color: #b8c0ca; font-size: 1.05rem; line-height: 1.75; max-width: 860px; margin: 0 0 18px; }
+    .legal-lead strong { color: #e6e9ed; }
+    .legal-meta { display: flex; gap: 18px; flex-wrap: wrap; }
+    .legal-meta-item { color: #8b93a1; font-size: 0.88rem; }
+    .legal-meta-item i { color: var(--accent); margin-right: 8px; }
+    .legal-meta-item a { color: var(--accent); }
+
+    .legal-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 40px; align-items: start; }
+    .legal-toc { position: sticky; top: 92px; background: #11151c; border: 1px solid var(--card-border); border-radius: 10px; padding: 20px; }
+    .legal-toc-title { font-family: 'Ubuntu Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: #8b93a1; margin: 0 0 14px; }
+    .legal-toc nav { display: flex; flex-direction: column; gap: 8px; }
+    .legal-toc a { color: #aab2bd; font-size: 0.86rem; line-height: 1.45; padding: 4px 0; transition: color 0.2s; }
+    .legal-toc a:hover { color: var(--accent); }
+
+    .legal-content { min-width: 0; }
+    .legal-notice { display: flex; gap: 14px; background: rgba(0, 212, 255, 0.06); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 10px; padding: 18px 20px; margin-bottom: 28px; }
+    .legal-notice i { color: var(--accent); margin-top: 4px; }
+    .legal-notice p { margin: 0; color: #cfd6df; line-height: 1.75; font-size: 0.95rem; }
+    .legal-notice a { color: var(--accent); }
+
+    .legal-section { padding: 28px 0; border-bottom: 1px solid #1f2630; }
+    .legal-section:last-child { border-bottom: none; padding-bottom: 0; }
+    .legal-section h2 { color: #fff; font-size: 1.45rem; margin: 0 0 14px; line-height: 1.3; }
+    .legal-section p { color: #b8c0ca; line-height: 1.8; margin: 0 0 14px; font-size: 0.96rem; }
+    .legal-section p:last-child { margin-bottom: 0; }
+    .legal-section ul { margin: 0 0 14px; padding-left: 20px; color: #b8c0ca; line-height: 1.8; font-size: 0.96rem; }
+    .legal-section li { margin-bottom: 8px; }
+    .legal-section a { color: var(--accent); }
+    .legal-section strong { color: #e6e9ed; }
+
+    @media (max-width: 960px) {
+        .legal-layout { grid-template-columns: 1fr; gap: 24px; }
+        .legal-toc { position: static; }
+        .legal-toc nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 16px; }
+    }
+    @media (max-width: 600px) {
+        .legal-hero { padding: 72px 0 44px; }
+        .legal-section { padding: 22px 0; }
+        .legal-notice { flex-direction: column; gap: 8px; }
+    }
+</style>

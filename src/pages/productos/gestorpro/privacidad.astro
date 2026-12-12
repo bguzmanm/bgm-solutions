@@ -1,0 +1,347 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import Footer from "../../../components/Footer.astro";
+import ScrollTop from "../../../components/ScrollTop.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+
+const lastUpdated = "12 de diciembre de 2026";
+---
+
+<Layout
+    title="Política de Privacidad - GestorPro | BGM Solutions"
+    description="Política de Privacidad de GestorPro, aplicación móvil desarrollada por BGM Solutions. Conoce qué datos recopilamos, cómo los protegemos y cómo ejercer tus derechos."
+>
+    <header class="legal-hero">
+        <div class="container">
+            <Breadcrumbs items={[
+                { label: "Productos", href: "/productos" },
+                { label: "GestorPro", href: "/productos/gestorpro" },
+                { label: "Privacidad" },
+            ]} />
+            <p class="term-eyebrow"><span class="term-prompt">$</span> gestorpro/privacidad</p>
+            <h1>Política de Privacidad</h1>
+            <p class="legal-lead">
+                Esta política describe cómo se recopila, utiliza y protege la información en la aplicación móvil
+                <strong>GestorPro</strong>, desarrollada y operada por <strong>BGM Solutions</strong>.
+            </p>
+            <div class="legal-meta">
+                <span class="legal-meta-item"><i class="fas fa-calendar" aria-hidden="true"></i> Última actualización: {lastUpdated}</span>
+                <span class="legal-meta-item"><i class="fas fa-globe" aria-hidden="true"></i> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container legal-layout">
+            <aside class="legal-toc" aria-label="Índice de contenidos">
+                <p class="legal-toc-title">Contenido</p>
+                <nav>
+                    <a href="#responsable">1. Responsable</a>
+                    <a href="#datos">2. Datos recopilados</a>
+                    <a href="#pagos">3. Pagos y suscripciones</a>
+                    <a href="#finalidad">4. Finalidad y no comercialización</a>
+                    <a href="#infraestructura">5. Infraestructura y seguridad</a>
+                    <a href="#permisos">6. Permisos del dispositivo</a>
+                    <a href="#conservacion">7. Conservación</a>
+                    <a href="#derechos">8. Derechos y eliminación</a>
+                    <a href="#menores">9. Menores de edad</a>
+                    <a href="#cambios">10. Cambios a esta política</a>
+                    <a href="#contacto">11. Contacto</a>
+                </nav>
+            </aside>
+
+            <article class="legal-content">
+                <div class="legal-notice">
+                    <i class="fas fa-circle-info" aria-hidden="true"></i>
+                    <p>
+                        <strong>GestorPro</strong> es una aplicación desarrollada y operada por <strong>BGM Solutions</strong>
+                        (<a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a>), con operación en Chile. Al usar la aplicación,
+                        aceptas las prácticas descritas en esta política.
+                    </p>
+                </div>
+
+                <section id="responsable" class="legal-section">
+                    <h2>1. Responsable del tratamiento</h2>
+                    <p>El responsable del tratamiento de los datos personales tratados a través de GestorPro es:</p>
+                    <ul>
+                        <li><strong>Aplicación:</strong> GestorPro</li>
+                        <li><strong>Desarrollador y operador:</strong> BGM Solutions</li>
+                        <li><strong>Sitio web:</strong> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></li>
+                        <li><strong>Correo de contacto:</strong> <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a></li>
+                    </ul>
+                </section>
+
+                <section id="datos" class="legal-section">
+                    <h2>2. Datos que recopilamos</h2>
+                    <p>Recopilamos únicamente los datos necesarios para operar la aplicación y entregar sus funcionalidades.</p>
+
+                    <h3>2.1. Datos de cuenta</h3>
+                    <ul>
+                        <li>Correo electrónico.</li>
+                        <li>Credenciales de acceso (gestionadas de forma segura; no almacenamos contraseñas en texto plano).</li>
+                    </ul>
+
+                    <h3>2.2. Datos opcionales del perfil comercial</h3>
+                    <p>Información que el usuario puede ingresar voluntariamente para personalizar sus cotizaciones y documentos:</p>
+                    <ul>
+                        <li>Nombre comercial o razón social.</li>
+                        <li>RUT.</li>
+                        <li>Teléfono de contacto.</li>
+                        <li>Logotipo.</li>
+                        <li>Datos de transferencia bancaria (banco, tipo de cuenta, número, titular, correo), utilizados para estamparlos en los PDF que el propio usuario genera.</li>
+                    </ul>
+
+                    <h3>2.3. Datos ingresados por el usuario sobre sus clientes</h3>
+                    <p>GestorPro permite al usuario registrar información de sus propios clientes para operar el servicio. Estos datos son controlados por el usuario dentro de su cuenta:</p>
+                    <ul>
+                        <li>Nombre del cliente.</li>
+                        <li>Teléfono/WhatsApp.</li>
+                        <li>Dirección del servicio.</li>
+                        <li>Notas, cotizaciones, montos y citas agendadas asociadas.</li>
+                    </ul>
+
+                    <h3>2.4. Datos técnicos y de diagnóstico</h3>
+                    <ul>
+                        <li>Registros técnicos anónimos o seudonimizados de diagnóstico (por ejemplo, errores de la app, versión, tipo de dispositivo) para detectar fallas y mejorar la estabilidad.</li>
+                    </ul>
+                </section>
+
+                <section id="pagos" class="legal-section">
+                    <h2>3. Pagos y suscripciones</h2>
+                    <p>
+                        Los cobros de planes pagos son procesados íntegramente por las plataformas de pago oficiales:
+                        <strong>Google Play Billing</strong> (Android), <strong>Apple In-App Purchase</strong> (iOS) y
+                        <strong>RevenueCat</strong> como proveedor de gestión de suscripciones.
+                    </p>
+                    <p>
+                        <strong>GestorPro y BGM Solutions no recopilan, no procesan ni almacenan números de tarjetas de crédito/débito
+                        ni claves bancarias de pago.</strong> La información de pago es tratada directamente por Google, Apple y/o RevenueCat
+                        conforme a sus propias políticas.
+                    </p>
+                </section>
+
+                <section id="finalidad" class="legal-section">
+                    <h2>4. Finalidad del tratamiento y no comercialización</h2>
+                    <p>Usamos los datos exclusivamente para:</p>
+                    <ul>
+                        <li>Crear y administrar la cuenta del usuario.</li>
+                        <li>Operar las funciones de cotizaciones, agenda, control de caja y generación de PDF.</li>
+                        <li>Sincronizar la información del usuario entre sus dispositivos.</li>
+                        <li>Gestionar el estado de la suscripción (plan gratuito o Pro).</li>
+                        <li>Responder solicitudes de soporte técnico.</li>
+                        <li>Mejorar la estabilidad y seguridad de la aplicación.</li>
+                    </ul>
+                    <p>
+                        <strong>No vendemos, no arrendamos ni compartimos datos personales con terceros para fines publicitarios o de marketing.</strong>
+                        Solo compartimos información con proveedores estrictamente necesarios para operar el servicio (infraestructura y gestión de suscripciones),
+                        bajo obligaciones de confidencialidad y seguridad.
+                    </p>
+                </section>
+
+                <section id="infraestructura" class="legal-section">
+                    <h2>5. Infraestructura y seguridad</h2>
+                    <p>
+                        GestorPro utiliza <strong>Supabase</strong> como plataforma de infraestructura (autenticación y base de datos).
+                        Aplicamos medidas razonables de seguridad, incluyendo:
+                    </p>
+                    <ul>
+                        <li><strong>Cifrado en tránsito:</strong> comunicaciones protegidas mediante TLS/HTTPS.</li>
+                        <li><strong>Cifrado en reposo:</strong> datos almacenados en infraestructura con cifrado en reposo.</li>
+                        <li><strong>Aislamiento por usuario:</strong> políticas de acceso a nivel de fila (Row Level Security, RLS) para que cada usuario acceda únicamente a su propia información.</li>
+                        <li>Controles de acceso y autenticación para proteger las cuentas.</li>
+                    </ul>
+                    <p>
+                        El tratamiento de datos se realiza conforme a la legislación chilena aplicable, incluyendo la
+                        <strong>Ley N° 19.628</strong> sobre Protección de la Vida Privada y la <strong>Ley N° 21.719</strong> sobre Protección de Datos Personales.
+                    </p>
+                </section>
+
+                <section id="permisos" class="legal-section">
+                    <h2>6. Permisos del dispositivo</h2>
+                    <p>La aplicación puede solicitar los siguientes permisos, únicamente para las funciones indicadas:</p>
+                    <ul>
+                        <li><strong>Galería / almacenamiento / fotos:</strong> para seleccionar el logotipo del perfil comercial y guardar o compartir los PDF de cotizaciones generados por el usuario.</li>
+                        <li><strong>Notificaciones locales:</strong> para mostrar recordatorios de visitas agendadas en el propio dispositivo.</li>
+                    </ul>
+                    <p>Puedes denegar o revocar estos permisos desde los ajustes de tu dispositivo; algunas funciones podrían dejar de estar disponibles.</p>
+                </section>
+
+                <section id="conservacion" class="legal-section">
+                    <h2>7. Conservación de los datos</h2>
+                    <p>
+                        Conservamos los datos mientras la cuenta esté activa y sean necesarios para prestar el servicio.
+                        Si solicitas la eliminación de tu cuenta, eliminaremos tus datos conforme a lo indicado en la sección
+                        <a href="#derechos">Derechos y eliminación de datos</a>.
+                    </p>
+                </section>
+
+                <section id="derechos" class="legal-section">
+                    <h2>8. Derechos y eliminación de datos</h2>
+                    <p>Puedes solicitar el acceso, rectificación o eliminación de tus datos personales.</p>
+                    <p>
+                        Para eliminar tu cuenta y los datos asociados, puedes hacerlo directamente desde la app o solicitarlo por correo.
+                        Revisa las instrucciones detalladas en:
+                        <a href="/productos/gestorpro/eliminar-cuenta"><strong>Eliminar cuenta y datos de GestorPro</strong></a>.
+                    </p>
+                    <p>
+                        También puedes escribirnos a <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a>.
+                    </p>
+                </section>
+
+                <section id="menores" class="legal-section">
+                    <h2>9. Menores de edad</h2>
+                    <p>
+                        GestorPro está dirigida a profesionales y no está pensada para menores de 18 años. No recopilamos intencionalmente
+                        datos personales de menores de edad.
+                    </p>
+                </section>
+
+                <section id="cambios" class="legal-section">
+                    <h2>10. Cambios a esta política</h2>
+                    <p>
+                        Podemos actualizar esta Política de Privacidad para reflejar cambios en la aplicación o en la normativa aplicable.
+                        Publicaremos la versión vigente en esta misma URL e indicaremos la fecha de última actualización.
+                    </p>
+                </section>
+
+                <section id="contacto" class="legal-section">
+                    <h2>11. Contacto</h2>
+                    <p>Si tienes preguntas sobre esta política o el tratamiento de tus datos, contáctanos en:</p>
+                    <ul>
+                        <li><strong>Correo:</strong> <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a></li>
+                        <li><strong>Responsable:</strong> BGM Solutions</li>
+                        <li><strong>Sitio web:</strong> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></li>
+                    </ul>
+                </section>
+            </article>
+        </div>
+    </section>
+
+    <Footer />
+    <ScrollTop />
+</Layout>
+
+<style>
+    .legal-hero {
+        width: 100%;
+        padding: 88px 0 56px;
+        background:
+            linear-gradient(rgba(9, 12, 16, 0.94), rgba(9, 12, 16, 0.98)),
+            radial-gradient(circle at 75% 20%, rgba(0, 212, 255, 0.1), transparent 45%);
+        border-bottom: 1px solid var(--card-border);
+    }
+    .legal-hero h1 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.15;
+        margin: 0 0 16px;
+        color: #fff;
+    }
+    .legal-lead {
+        color: #b8c0ca;
+        font-size: 1.05rem;
+        line-height: 1.75;
+        max-width: 860px;
+        margin: 0 0 18px;
+    }
+    .legal-lead strong { color: #e6e9ed; }
+    .legal-meta { display: flex; gap: 18px; flex-wrap: wrap; }
+    .legal-meta-item { color: #8b93a1; font-size: 0.88rem; }
+    .legal-meta-item i { color: var(--accent); margin-right: 8px; }
+    .legal-meta-item a { color: var(--accent); }
+
+    .legal-layout {
+        display: grid;
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 40px;
+        align-items: start;
+    }
+    .legal-toc {
+        position: sticky;
+        top: 92px;
+        background: #11151c;
+        border: 1px solid var(--card-border);
+        border-radius: 10px;
+        padding: 20px;
+    }
+    .legal-toc-title {
+        font-family: 'Ubuntu Mono', monospace;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #8b93a1;
+        margin: 0 0 14px;
+    }
+    .legal-toc nav { display: flex; flex-direction: column; gap: 8px; }
+    .legal-toc a {
+        color: #aab2bd;
+        font-size: 0.86rem;
+        line-height: 1.45;
+        padding: 4px 0;
+        transition: color 0.2s;
+    }
+    .legal-toc a:hover { color: var(--accent); }
+
+    .legal-content { min-width: 0; }
+    .legal-notice {
+        display: flex;
+        gap: 14px;
+        background: rgba(0, 212, 255, 0.06);
+        border: 1px solid rgba(0, 212, 255, 0.2);
+        border-radius: 10px;
+        padding: 18px 20px;
+        margin-bottom: 28px;
+    }
+    .legal-notice i { color: var(--accent); margin-top: 4px; }
+    .legal-notice p { margin: 0; color: #cfd6df; line-height: 1.75; font-size: 0.95rem; }
+    .legal-notice a { color: var(--accent); }
+
+    .legal-section {
+        padding: 28px 0;
+        border-bottom: 1px solid #1f2630;
+    }
+    .legal-section:last-child { border-bottom: none; padding-bottom: 0; }
+    .legal-section h2 {
+        color: #fff;
+        font-size: 1.45rem;
+        margin: 0 0 14px;
+        line-height: 1.3;
+    }
+    .legal-section h3 {
+        color: #e6e9ed;
+        font-size: 1.05rem;
+        margin: 20px 0 10px;
+    }
+    .legal-section p {
+        color: #b8c0ca;
+        line-height: 1.8;
+        margin: 0 0 14px;
+        font-size: 0.96rem;
+    }
+    .legal-section p:last-child { margin-bottom: 0; }
+    .legal-section ul {
+        margin: 0 0 14px;
+        padding-left: 20px;
+        color: #b8c0ca;
+        line-height: 1.8;
+        font-size: 0.96rem;
+    }
+    .legal-section li { margin-bottom: 8px; }
+    .legal-section li:last-child { margin-bottom: 0; }
+    .legal-section a { color: var(--accent); }
+    .legal-section strong { color: #e6e9ed; }
+
+    @media (max-width: 960px) {
+        .legal-layout { grid-template-columns: 1fr; gap: 24px; }
+        .legal-toc { position: static; }
+        .legal-toc nav {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 6px 16px;
+        }
+    }
+    @media (max-width: 600px) {
+        .legal-hero { padding: 72px 0 44px; }
+        .legal-section { padding: 22px 0; }
+        .legal-notice { flex-direction: column; gap: 8px; }
+    }
+</style>

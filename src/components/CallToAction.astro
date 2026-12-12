@@ -1,11 +1,15 @@
 ---
-const {title, paragraph} = Astro.props;
+const { title, paragraph } = Astro.props;
 ---
+
 <section
     class="container section-padding bg-dark-alt"
-    style="border-radius: 12px; text-align: center; margin-bottom: 80px;">
+    style="border-radius: 12px; text-align: center; margin-bottom: 80px;"
+>
     <h2>{title}</h2>
-    <p style="margin-bottom: 30px; color: #aaa;">
-        {paragraph}
+    <p style="margin-bottom: 30px; color: #aaa;">{paragraph}</p>
+    <p>
+        Escribenos a{" "}
+        <a href="mailto:ventas@bgm-solutions.cl">ventas@bgm-solutions.cl</a>
     </p>
 </section>

@@ -1,0 +1,492 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Footer from "../../components/Footer.astro";
+import ScrollTop from "../../components/ScrollTop.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+
+const lastUpdated = "12 de diciembre de 2026";
+---
+
+<Layout
+    title="GestorPro - Cotizaciones, agenda y caja para técnicos | BGM Solutions"
+    description="GestorPro es la app móvil de BGM Solutions para técnicos y servicios independientes en Chile: cotizaciones en PDF, agenda de visitas y control de caja en un solo lugar."
+>
+    <header class="gp-hero">
+        <div class="container gp-hero-inner">
+            <div class="gp-hero-copy">
+                <Breadcrumbs items={[
+                    { label: "Productos", href: "/productos" },
+                    { label: "GestorPro" },
+                ]} />
+                <p class="term-eyebrow"><span class="term-prompt">$</span> productos/gestorpro</p>
+                <div class="gp-brand">
+                    <img src="/images/gestorpro-logo.png" alt="Logo de GestorPro" class="gp-logo" width="112" height="112" loading="eager" decoding="async" />
+                    <div class="gp-brand-text">
+                        <div class="gp-badges">
+                            <span class="badge badge-accent">Disponible próximamente en Google Play</span>
+                            <span class="badge">Android</span>
+                            <span class="badge badge-muted">iOS próximamente</span>
+                        </div>
+                        <h1>GestorPro</h1>
+                    </div>
+                </div>
+                <p class="gp-subtitle">
+                    Cotizaciones en PDF, agenda de visitas y control de caja para técnicos
+                    y servicios independientes.
+                </p>
+                <p class="gp-lead">
+                    Ordena tu operación desde el celular: cotiza rápido, confirma visitas y
+                    sabe cuánto te deben y cuánto has cobrado, sin planillas complicadas.
+                </p>
+                <div class="gp-cta">
+                    <span class="store-btn store-btn-disabled" aria-disabled="true" title="Próximamente en Google Play">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        <span class="store-btn-text">
+                            <small>Próximamente en</small>
+                            <strong>Google Play</strong>
+                        </span>
+                    </span>
+                    <span class="store-btn store-btn-disabled" aria-disabled="true" title="Próximamente en App Store">
+                        <i class="fab fa-apple" aria-hidden="true"></i>
+                        <span class="store-btn-text">
+                            <small>Próximamente en</small>
+                            <strong>App Store</strong>
+                        </span>
+                    </span>
+                </div>
+                <p class="gp-cta-note">
+                    <i class="fas fa-circle-info" aria-hidden="true"></i>
+                    Producto desarrollado por <a href="/">BGM Solutions</a> en Chile.
+                </p>
+            </div>
+
+            <div class="gp-hero-panel" aria-label="Vista resumida de GestorPro">
+                <div class="gp-panel">
+                    <div class="gp-panel-head">
+                        <span>Resumen del mes</span>
+                        <span class="gp-panel-live"><i class="fas fa-circle" aria-hidden="true"></i>GestorPro</span>
+                    </div>
+                    <div class="gp-kpis">
+                        <div class="gp-kpi">
+                            <span class="gp-kpi-label">Por cobrar</span>
+                            <span class="gp-kpi-value" style="--d: 0.15s;">$420.000</span>
+                        </div>
+                        <div class="gp-kpi gp-kpi-good">
+                            <span class="gp-kpi-label">Cobrado</span>
+                            <span class="gp-kpi-value" style="--d: 0.25s;">$1.280.000</span>
+                        </div>
+                    </div>
+                    <div class="gp-panel-list">
+                        <div class="gp-list-item" style="--d: 0.35s;">
+                            <div class="gp-list-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div>
+                            <div>
+                                <strong>Cotización enviada</strong>
+                                <span>Mantención calefón · hace 5 min</span>
+                            </div>
+                            <span class="gp-pill">PDF</span>
+                        </div>
+                        <div class="gp-list-item" style="--d: 0.5s;">
+                            <div class="gp-list-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+                            <div>
+                                <strong>Visita agendada</strong>
+                                <span>Mañana 10:00 · Ñuñoa</span>
+                            </div>
+                            <span class="gp-pill gp-pill-warn">Agenda</span>
+                        </div>
+                        <div class="gp-list-item" style="--d: 0.65s;">
+                            <div class="gp-list-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></div>
+                            <div>
+                                <strong>Abono recibido</strong>
+                                <span>Instalación eléctrica · $50.000</span>
+                            </div>
+                            <span class="gp-pill gp-pill-good">Caja</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="sec-head">
+                <h2>Todo lo que necesitas en terreno</h2>
+                <p class="sub">Menos administración, más tiempo para tu trabajo.</p>
+            </div>
+            <div class="gp-features">
+                <article class="gp-feature">
+                    <div class="gp-feature-icon"><i class="fas fa-wallet" aria-hidden="true"></i></div>
+                    <h3>Control de Caja</h3>
+                    <p>Resumen inmediato de saldos por cobrar vs. cobrado en el mes, para saber cómo va tu negocio de un vistazo.</p>
+                </article>
+                <article class="gp-feature">
+                    <div class="gp-feature-icon"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+                    <h3>Cotizador Express (60s)</h3>
+                    <p>Cálculo automático de abono, datos bancarios estampados y generación de PDF listo para enviar por WhatsApp.</p>
+                </article>
+                <article class="gp-feature">
+                    <div class="gp-feature-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
+                    <h3>Agenda Anti-Ausencias</h3>
+                    <p>Integración con Waze/Google Maps y recordatorios prellenados por WhatsApp para confirmar visitas y llegar a tiempo.</p>
+                </article>
+                <article class="gp-feature">
+                    <div class="gp-feature-icon"><i class="fas fa-id-badge" aria-hidden="true"></i></div>
+                    <h3>Perfil Comercial</h3>
+                    <p>Personaliza tus cotizaciones con tu logo y color de marca para entregar una imagen profesional en cada trabajo.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-dark-alt section-padding">
+        <div class="container">
+            <div class="sec-head">
+                <h2>Planes simples y transparentes</h2>
+                <p class="sub">Comienza gratis y paga solo cuando necesites más capacidad. Precios referenciales en CLP.</p>
+            </div>
+            <div class="gp-plans">
+                <article class="gp-plan">
+                    <p class="gp-plan-label">Para empezar</p>
+                    <h3 class="gp-plan-name">Básico</h3>
+                    <div class="gp-plan-price">
+                        <span class="gp-price">$0</span>
+                        <span class="gp-price-term">/ mes</span>
+                    </div>
+                    <p class="gp-plan-desc">Ideal para ordenar tus primeros trabajos.</p>
+                    <ul class="gp-plan-list">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Hasta 5 cotizaciones</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Agenda de visitas</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Control básico de caja</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Perfil comercial</li>
+                    </ul>
+                    <p class="gp-plan-note">Gratis</p>
+                </article>
+
+                <article class="gp-plan gp-plan-featured">
+                    <p class="gp-plan-label">Más elegido</p>
+                    <h3 class="gp-plan-name">Pro Mensual</h3>
+                    <div class="gp-plan-price">
+                        <span class="gp-price">$12.990</span>
+                        <span class="gp-price-term">CLP / mes</span>
+                    </div>
+                    <p class="gp-plan-desc">Para técnicos que cotizan y trabajan todas las semanas.</p>
+                    <ul class="gp-plan-list">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Cotizaciones ilimitadas</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> PDF con logo y datos bancarios</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Agenda + recordatorios WhatsApp</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Control de caja completo</li>
+                    </ul>
+                    <p class="gp-plan-note">Renovación automática vía tienda</p>
+                </article>
+
+                <article class="gp-plan">
+                    <p class="gp-plan-label">Ahorra 2 meses</p>
+                    <h3 class="gp-plan-name">Pro Trimestral</h3>
+                    <div class="gp-plan-price">
+                        <span class="gp-price">$29.990</span>
+                        <span class="gp-price-term">CLP / 3 meses</span>
+                    </div>
+                    <p class="gp-plan-desc">Mismo Pro, con mejor precio por trimestre.</p>
+                    <ul class="gp-plan-list">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Todo lo incluido en Pro</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Un solo pago trimestral</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Ideal para operación continua</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Soporte prioritario</li>
+                    </ul>
+                    <p class="gp-plan-note">Renovación automática vía tienda</p>
+                </article>
+            </div>
+            <p class="gp-plans-disclaimer">
+                * Precios referenciales en pesos chilenos (CLP). La suscripción se gestiona y renueva a través de Google Play o App Store
+                según la plataforma. Puedes cancelar en cualquier momento desde los ajustes de tu tienda.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container gp-support">
+            <div class="gp-support-card">
+                <p class="term-eyebrow"><span class="term-prompt">$</span> soporte</p>
+                <h2>Soporte técnico</h2>
+                <p class="sub">
+                    ¿Tienes dudas sobre GestorPro, tu cuenta o una suscripción? Estamos para ayudarte.
+                </p>
+                <div class="gp-support-actions">
+                    <a class="gp-support-mail" href="mailto:soporte@bgm-solutions.cl">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <span>
+                            <strong>soporte@bgm-solutions.cl</strong>
+                            <small>Respuesta en horario hábil</small>
+                        </span>
+                    </a>
+                </div>
+                <p class="gp-support-meta">
+                    <strong>GestorPro</strong> es un producto desarrollado y operado por <strong>BGM Solutions</strong>
+                    (<a href="https://bgm-solutions.cl">bgm-solutions.cl</a>).
+                </p>
+            </div>
+
+            <div class="gp-legal-card">
+                <h3>Información legal</h3>
+                <p>Documentos oficiales de la aplicación GestorPro:</p>
+                <ul class="gp-legal-links">
+                    <li>
+                        <a href="/productos/gestorpro/privacidad">
+                            <i class="fas fa-lock" aria-hidden="true"></i>
+                            <span>Política de Privacidad</span>
+                            <i class="fas fa-arrow-right gp-link-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/productos/gestorpro/eliminar-cuenta">
+                            <i class="fas fa-user-xmark" aria-hidden="true"></i>
+                            <span>Eliminar cuenta y datos</span>
+                            <i class="fas fa-arrow-right gp-link-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/productos/gestorpro/terminos">
+                            <i class="fas fa-file-contract" aria-hidden="true"></i>
+                            <span>Términos y Condiciones</span>
+                            <i class="fas fa-arrow-right gp-link-arrow" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+                <p class="gp-legal-updated">Última actualización: {lastUpdated}</p>
+            </div>
+        </div>
+    </section>
+
+    <Footer />
+    <ScrollTop />
+</Layout>
+
+<style>
+    .gp-hero {
+        width: 100%;
+        padding: 96px 0 88px;
+        background:
+            linear-gradient(rgba(9, 12, 16, 0.9), rgba(9, 12, 16, 0.96)),
+            radial-gradient(circle at 80% 15%, rgba(0, 212, 255, 0.14), transparent 45%);
+        border-bottom: 1px solid var(--card-border);
+    }
+    .gp-hero-inner {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 56px;
+        align-items: center;
+    }
+    .gp-brand { display: flex; align-items: center; gap: 20px; margin-bottom: 18px; }
+    .gp-logo {
+        width: 112px; height: 112px; flex-shrink: 0;
+        border-radius: 24px;
+        background: #11151c;
+        border: 1px solid #2b3a47;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+        object-fit: cover;
+    }
+    .gp-brand-text { min-width: 0; }
+    .gp-brand-text h1 { margin-bottom: 0; }
+    .gp-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .badge {
+        font-family: 'Ubuntu Mono', monospace;
+        font-size: 0.72rem;
+        letter-spacing: 0.5px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        border: 1px solid #2b3a47;
+        color: #c7ced8;
+        background: #0c0f14;
+        white-space: nowrap;
+    }
+    .badge-accent { color: var(--accent); border-color: rgba(0,212,255,0.35); background: rgba(0,212,255,0.08); }
+    .badge-muted { color: #8b93a1; }
+    .gp-hero-copy h1 {
+        font-size: clamp(2.4rem, 5vw, 3.8rem);
+        line-height: 1.05;
+        margin: 0 0 14px;
+        color: #fff;
+    }
+    .gp-subtitle {
+        font-size: 1.25rem;
+        color: #e6e9ed;
+        line-height: 1.5;
+        margin: 0 0 16px;
+        max-width: 640px;
+    }
+    .gp-lead {
+        color: #aab2bd;
+        font-size: 1.02rem;
+        line-height: 1.75;
+        margin: 0 0 28px;
+        max-width: 620px;
+    }
+    .gp-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+    .store-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 20px;
+        border-radius: 8px;
+        border: 1px solid #2b3a47;
+        background: #11151c;
+        color: #fff;
+        min-width: 180px;
+    }
+    .store-btn i { font-size: 1.6rem; color: #e6e9ed; }
+    .store-btn-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .store-btn-text small { font-size: 0.68rem; color: #8b93a1; letter-spacing: 0.3px; }
+    .store-btn-text strong { font-size: 1rem; font-weight: 700; }
+    .store-btn-disabled { opacity: 0.75; cursor: default; }
+    .gp-cta-note { color: #8b93a1; font-size: 0.9rem; margin: 0; }
+    .gp-cta-note i { color: var(--accent); margin-right: 6px; }
+    .gp-cta-note a { color: var(--accent); }
+
+    /* Panel */
+    .gp-panel {
+        background: #11151c;
+        border: 1px solid #232a35;
+        border-radius: 12px;
+        padding: 22px;
+        box-shadow: 0 30px 60px rgba(0,0,0,0.45);
+        animation: ds-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    }
+    .gp-panel-head {
+        display: flex; justify-content: space-between; align-items: center;
+        font-family: 'Ubuntu Mono', monospace; font-size: 0.8rem;
+        color: #8b93a1; text-transform: uppercase; letter-spacing: 1px;
+        padding-bottom: 14px; border-bottom: 1px solid #232a35; margin-bottom: 18px;
+    }
+    .gp-panel-live { color: #2dd4a7; }
+    .gp-panel-live i { font-size: 0.5rem; vertical-align: middle; margin-right: 6px; animation: ds-pulse 1.6s ease-in-out infinite; }
+    .gp-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+    .gp-kpi { background: #0c0f14; border: 1px solid #232a35; border-radius: 8px; padding: 16px; }
+    .gp-kpi-label { display: block; font-size: 0.78rem; color: #8b93a1; margin-bottom: 6px; }
+    .gp-kpi-value {
+        display: block; font-family: 'Ubuntu Mono', monospace; font-size: 1.7rem; color: #fff; font-weight: 700;
+        opacity: 0;
+        animation: ds-fade 0.45s ease var(--d, 0.15s) both;
+    }
+    .gp-kpi-good .gp-kpi-value { color: #2dd4a7; }
+    .gp-panel-list { display: flex; flex-direction: column; gap: 10px; }
+    .gp-list-item {
+        display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: center;
+        background: #0c0f14; border: 1px solid #232a35; border-radius: 8px; padding: 12px 14px;
+        opacity: 0;
+        animation: ds-fade 0.45s ease var(--d, 0.3s) both;
+    }
+    .gp-list-icon {
+        width: 36px; height: 36px; border-radius: 8px; background: rgba(0,212,255,0.08);
+        color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 0.9rem;
+    }
+    .gp-list-item strong { display: block; color: #e6e9ed; font-size: 0.9rem; margin-bottom: 2px; }
+    .gp-list-item span { display: block; color: #8b93a1; font-size: 0.78rem; }
+    .gp-pill {
+        font-family: 'Ubuntu Mono', monospace; font-size: 0.65rem; padding: 5px 8px; border-radius: 999px;
+        color: var(--accent); border: 1px solid rgba(0,212,255,0.3); background: rgba(0,212,255,0.06);
+    }
+    .gp-pill-good { color: #2dd4a7; border-color: rgba(45,212,167,0.3); background: rgba(45,212,167,0.06); }
+    .gp-pill-warn { color: #ffb454; border-color: rgba(255,180,84,0.3); background: rgba(255,180,84,0.06); }
+
+    /* Features */
+    .gp-features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .gp-feature {
+        background: #11151c; border: 1px solid var(--card-border); border-radius: 10px; padding: 28px 24px;
+        transition: border-color 0.3s;
+    }
+    .gp-feature:hover { border-color: #2b3a47; }
+    .gp-feature-icon {
+        width: 44px; height: 44px; border-radius: 10px; background: rgba(0,212,255,0.1);
+        border: 1px solid rgba(0,212,255,0.2); color: var(--accent);
+        display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 1.05rem;
+    }
+    .gp-feature h3 { color: #fff; font-size: 1.15rem; margin: 0 0 10px; line-height: 1.3; }
+    .gp-feature p { color: #aab2bd; font-size: 0.94rem; line-height: 1.7; margin: 0; }
+
+    /* Plans */
+    .gp-plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
+    .gp-plan {
+        background: #11151c; border: 1px solid var(--card-border); border-radius: 12px; padding: 30px 26px;
+        display: flex; flex-direction: column;
+    }
+    .gp-plan-featured { border-color: rgba(0,212,255,0.45); box-shadow: 0 0 0 1px rgba(0,212,255,0.15); position: relative; }
+    .gp-plan-label {
+        font-family: 'Ubuntu Mono', monospace; font-size: 0.72rem; color: var(--accent);
+        text-transform: uppercase; letter-spacing: 1px; margin: 0 0 10px;
+    }
+    .gp-plan-name { color: #fff; font-size: 1.5rem; margin: 0 0 16px; }
+    .gp-plan-price { display: flex; align-items: baseline; gap: 8px; margin-bottom: 14px; }
+    .gp-price { font-size: 2rem; font-weight: 800; color: #fff; font-family: 'Ubuntu Mono', monospace; }
+    .gp-price-term { color: #8b93a1; font-size: 0.95rem; }
+    .gp-plan-desc { color: #aab2bd; font-size: 0.94rem; line-height: 1.6; margin: 0 0 20px; min-height: 44px; }
+    .gp-plan-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; flex-grow: 1; }
+    .gp-plan-list li { color: #d7dce3; font-size: 0.92rem; display: flex; gap: 10px; align-items: flex-start; }
+    .gp-plan-list i { color: var(--accent); margin-top: 4px; font-size: 0.78rem; }
+    .gp-plan-note { color: #8b93a1; font-size: 0.8rem; margin: 0; padding-top: 16px; border-top: 1px solid #232a35; }
+    .gp-plans-disclaimer { margin: 24px 0 0; color: #8b93a1; font-size: 0.84rem; line-height: 1.7; max-width: 920px; }
+
+    /* Support & legal */
+    .gp-support { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: stretch; }
+    .gp-support-card, .gp-legal-card {
+        background: #11151c; border: 1px solid var(--card-border); border-radius: 12px; padding: 32px;
+    }
+    .gp-support-card h2 { color: #fff; margin: 0 0 10px; font-size: 1.8rem; }
+    .gp-support-card .sub { margin-bottom: 24px; }
+    .gp-support-mail {
+        display: inline-flex; align-items: center; gap: 14px; padding: 16px 20px;
+        background: #0c0f14; border: 1px solid #232a35; border-radius: 10px; color: #fff;
+        text-decoration: none; transition: border-color 0.3s;
+    }
+    .gp-support-mail:hover { border-color: rgba(0,212,255,0.4); }
+    .gp-support-mail > i { font-size: 1.2rem; color: var(--accent); }
+    .gp-support-mail strong { display: block; color: #fff; font-size: 1rem; margin-bottom: 2px; }
+    .gp-support-mail small { display: block; color: #8b93a1; font-size: 0.8rem; font-weight: normal; }
+    .gp-support-meta { margin: 24px 0 0; color: #aab2bd; font-size: 0.92rem; line-height: 1.7; }
+    .gp-support-meta a { color: var(--accent); }
+    .gp-legal-card h3 { color: #fff; font-size: 1.25rem; margin: 0 0 8px; }
+    .gp-legal-card > p { color: #aab2bd; margin: 0 0 18px; font-size: 0.94rem; }
+    .gp-legal-links { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+    .gp-legal-links a {
+        display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+        background: #0c0f14; border: 1px solid #232a35; border-radius: 8px;
+        color: #e6e9ed; font-size: 0.94rem; transition: border-color 0.3s, color 0.3s;
+    }
+    .gp-legal-links a:hover { border-color: #2b3a47; color: var(--accent); }
+    .gp-legal-links a > i:first-child { color: var(--accent); width: 18px; text-align: center; }
+    .gp-legal-links span { flex: 1; }
+    .gp-link-arrow { color: #8b93a1; font-size: 0.75rem; }
+    .gp-legal-updated { margin: 18px 0 0; color: #8b93a1; font-size: 0.8rem; }
+
+    @media (max-width: 1100px) {
+        .gp-features { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 1024px) {
+        .gp-hero-inner { grid-template-columns: 1fr; gap: 40px; }
+        .gp-hero { padding: 72px 0 64px; }
+        .gp-support { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 900px) {
+        .gp-plans { grid-template-columns: 1fr; }
+        .gp-plan-desc { min-height: auto; }
+    }
+    @media (max-width: 700px) {
+        .gp-features { grid-template-columns: 1fr; }
+        .gp-kpis { grid-template-columns: 1fr; }
+        .gp-hero-copy h1 { font-size: 2.4rem; }
+    }
+    @media (max-width: 480px) {
+        .gp-list-item { grid-template-columns: 36px 1fr; }
+        .gp-pill { grid-column: 2; justify-self: start; }
+        .store-btn { width: 100%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .gp-panel,
+        .gp-panel-live i,
+        .gp-kpi-value,
+        .gp-list-item {
+            animation: none !important;
+            opacity: 1 !important;
+        }
+    }
+</style>

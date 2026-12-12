@@ -95,6 +95,97 @@ h1 {
     font-weight: bold;
 }
 
+.footer-links {
+    margin-top: 24px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 0.88rem;
+}
+
+.footer-links a {
+    color: #8b93a1;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: var(--accent);
+}
+
+.footer-sep {
+    color: #3a414d;
+    font-size: 0.8rem;
+}
+
+/* Breadcrumbs / volver */
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+    font-size: 0.88rem;
+}
+
+.bc-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #aab2bd;
+    font-weight: 500;
+    padding: 6px 0;
+    transition: color 0.2s;
+}
+
+.bc-back:hover {
+    color: var(--accent);
+}
+
+.bc-back i {
+    font-size: 0.78rem;
+}
+
+.bc-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    color: #6f7783;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.78rem;
+}
+
+.bc-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bc-sep {
+    color: #4a5260;
+}
+
+.bc-link {
+    color: #8b93a1;
+    font-weight: 400;
+    transition: color 0.2s;
+}
+
+.bc-link:hover {
+    color: var(--accent);
+}
+
+.bc-current {
+    color: #c7ced8;
+}
+
 a {
     color: var(--accent);
     text-decoration: none;

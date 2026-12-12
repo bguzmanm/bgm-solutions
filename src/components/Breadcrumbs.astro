@@ -1,0 +1,31 @@
+---
+interface Crumb {
+    label: string;
+    href?: string;
+}
+
+interface Props {
+    items: Crumb[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav class="breadcrumbs" aria-label="Ruta de navegación">
+    <a class="bc-back" href={items.length > 1 ? items[items.length - 2].href : items[0].href}>
+        <i class="fas fa-arrow-left" aria-hidden="true"></i>
+        <span>Volver</span>
+    </a>
+    <ol class="bc-list">
+        {items.map((item, index) => (
+            <li class="bc-item">
+                {index > 0 && <span class="bc-sep" aria-hidden="true">/</span>}
+                {item.href ? (
+                    <a class="bc-link" href={item.href}>{item.label}</a>
+                ) : (
+                    <span class="bc-current" aria-current="page">{item.label}</span>
+                )}
+            </li>
+        ))}
+    </ol>
+</nav>
