@@ -15,7 +15,8 @@ import CallToAction from "../../components/CallToAction.astro";
             <h1>Software que resuelve problemas reales</h1>
             <p class="hero-subtitle">
                 Además de consultoría y desarrollo a medida, creamos productos propios
-                pensados para el día a día de técnicos y servicios independientes en Chile.
+                pensados para el día a día de profesionales independientes y negocios
+                de servicios en Chile.
             </p>
         </div>
     </header>
@@ -53,6 +54,35 @@ import CallToAction from "../../components/CallToAction.astro";
                     </ul>
                     <div class="product-actions">
                         <a href="/productos/gestorpro" class="btn-primary">Ver GestorPro</a>
+                        <span class="product-note">Disponible próximamente en Google Play</span>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-card-top">
+                        <div class="product-logo-wrap">
+                            <img src="/images/qpro-logo.png" alt="Logo de Qpro" class="product-logo" width="72" height="72" loading="lazy" decoding="async" />
+                        </div>
+                        <div class="product-badges">
+                            <span class="badge badge-accent">Nuevo</span>
+                            <span class="badge">Android</span>
+                            <span class="badge badge-muted">iOS próximamente</span>
+                        </div>
+                    </div>
+                    <p class="product-eyebrow">App móvil para negocios con agenda</p>
+                    <h2 class="product-name">Qpro</h2>
+                    <p class="product-desc">
+                        Agenda de cupos, clientes y caja del día con descuento de sillón o box.
+                        Para barberos, estilistas, terapeutas, entrenadores y servicios a domicilio
+                        que quieren saber cuánto les queda de verdad.
+                    </p>
+                    <ul class="product-highlights">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Cupos con recordatorios por WhatsApp</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Caja líquida: bruto menos gastos y comisión</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Clientes, no-shows y packs prepagados</li>
+                    </ul>
+                    <div class="product-actions">
+                        <a href="/productos/qpro" class="btn-primary">Ver Qpro</a>
                         <span class="product-note">Disponible próximamente en Google Play</span>
                     </div>
                 </article>
@@ -110,7 +140,7 @@ import CallToAction from "../../components/CallToAction.astro";
     }
     .products-grid {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
         gap: 24px;
     }
     .product-card {
@@ -243,11 +273,6 @@ import CallToAction from "../../components/CallToAction.astro";
     .product-note {
         color: #8b93a1;
         font-size: 0.88rem;
-    }
-    @media (max-width: 900px) {
-        .products-grid {
-            grid-template-columns: 1fr;
-        }
     }
     @media (max-width: 600px) {
         .product-card {

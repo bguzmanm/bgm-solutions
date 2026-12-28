@@ -1,0 +1,272 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import Footer from "../../../components/Footer.astro";
+import ScrollTop from "../../../components/ScrollTop.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+
+const lastUpdated = "28 de diciembre de 2026";
+---
+
+<Layout
+    title="Eliminar cuenta y datos - Qpro | BGM Solutions"
+    description="Instrucciones para solicitar la eliminación de tu cuenta y datos de Qpro, aplicación desarrollada por BGM Solutions."
+>
+    <header class="legal-hero">
+        <div class="container">
+            <Breadcrumbs items={[
+                { label: "Productos", href: "/productos" },
+                { label: "Qpro", href: "/productos/qpro" },
+                { label: "Eliminar cuenta" },
+            ]} />
+            <p class="term-eyebrow"><span class="term-prompt">$</span> qpro/eliminar-cuenta</p>
+            <h1>Eliminar cuenta y datos</h1>
+            <p class="legal-lead">
+                En esta página encontrarás cómo solicitar la eliminación de tu cuenta y de los datos asociados a
+                <strong>Qpro</strong>, aplicación desarrollada y operada por <strong>BGM Solutions</strong>.
+            </p>
+            <div class="legal-meta">
+                <span class="legal-meta-item"><i class="fas fa-calendar" aria-hidden="true"></i> Última actualización: {lastUpdated}</span>
+                <span class="legal-meta-item"><i class="fas fa-globe" aria-hidden="true"></i> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container legal-layout">
+            <aside class="legal-toc" aria-label="Índice de contenidos">
+                <p class="legal-toc-title">Contenido</p>
+                <nav>
+                    <a href="#identificacion">Identificación</a>
+                    <a href="#opcion-app">Opción 1: desde la app</a>
+                    <a href="#opcion-correo">Opción 2: por correo</a>
+                    <a href="#que-se-elimina">Qué datos se eliminan</a>
+                    <a href="#suscripciones">Suscripciones activas</a>
+                    <a href="#contacto">Contacto</a>
+                </nav>
+            </aside>
+
+            <article class="legal-content">
+                <div class="legal-notice">
+                    <i class="fas fa-circle-info" aria-hidden="true"></i>
+                    <p>
+                        Esta página aplica a la aplicación <strong>Qpro</strong> del desarrollador <strong>BGM Solutions</strong>.
+                        La eliminación de la cuenta es <strong>permanente e irreversible</strong>.
+                    </p>
+                </div>
+
+                <section id="identificacion" class="legal-section">
+                    <h2>Identificación</h2>
+                    <ul>
+                        <li><strong>Aplicación:</strong> Qpro</li>
+                        <li><strong>Desarrollador:</strong> BGM Solutions</li>
+                        <li><strong>Sitio web:</strong> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></li>
+                        <li><strong>Correo de soporte:</strong> <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a></li>
+                    </ul>
+                </section>
+
+                <section id="opcion-app" class="legal-section">
+                    <h2>Opción 1: eliminar desde la aplicación móvil (inmediato)</h2>
+                    <p>Puedes eliminar tu cuenta directamente desde Qpro siguiendo esta ruta:</p>
+                    <ol class="steps">
+                        <li>
+                            <span class="step-num">1</span>
+                            <div>
+                                <strong>Abre Qpro</strong>
+                                <span>Inicia sesión con la cuenta que deseas eliminar.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">2</span>
+                            <div>
+                                <strong>Ve a Ajustes</strong>
+                                <span>Ingresa a la pestaña de Ajustes dentro de la app.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">3</span>
+                            <div>
+                                <strong>Eliminar cuenta</strong>
+                                <span>Selecciona la opción "Eliminar cuenta".</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">4</span>
+                            <div>
+                                <strong>Eliminar todo</strong>
+                                <span>Confirma la eliminación. El borrado es inmediato y permanente.</span>
+                            </div>
+                        </li>
+                    </ol>
+                    <p class="legal-note">
+                        <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                        Se borrarán tu perfil, clientes, cupos y caja. Esta acción no se puede deshacer: una vez confirmada,
+                        perderás el acceso a la cuenta y a los datos asociados.
+                    </p>
+                </section>
+
+                <section id="opcion-correo" class="legal-section">
+                    <h2>Opción 2: solicitar eliminación por correo (plazo máximo 5 días hábiles)</h2>
+                    <p>
+                        Si no puedes acceder a la aplicación, puedes solicitar la eliminación enviando un correo desde la
+                        <strong>dirección de correo registrada</strong> en tu cuenta a:
+                    </p>
+                    <div class="mail-card">
+                        <div class="mail-row">
+                            <span class="mail-label">Para</span>
+                            <span class="mail-value"><a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a></span>
+                        </div>
+                        <div class="mail-row">
+                            <span class="mail-label">Asunto</span>
+                            <span class="mail-value"><code>Solicitud de eliminación de cuenta Qpro</code></span>
+                        </div>
+                        <div class="mail-row">
+                            <span class="mail-label">Incluye</span>
+                            <span class="mail-value">El correo de la cuenta a eliminar y, opcionalmente, el motivo de la solicitud.</span>
+                        </div>
+                    </div>
+                    <p>
+                        Procesaremos la solicitud en un <strong>plazo máximo de 5 días hábiles</strong> desde la recepción del correo.
+                        Podremos solicitar una verificación adicional para confirmar que eres el titular de la cuenta.
+                    </p>
+                    <p>
+                        <a class="btn-primary mail-cta" href="mailto:soporte@bgm-solutions.cl?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20Qpro&body=Hola%2C%0A%0ASolicito%20la%20eliminaci%C3%B3n%20de%20mi%20cuenta%20Qpro%20y%20los%20datos%20asociados.%0A%0ACorreo%20de%20la%20cuenta%3A%20%0A%0AGracias.">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> Enviar solicitud por correo
+                        </a>
+                    </p>
+                </section>
+
+                <section id="que-se-elimina" class="legal-section">
+                    <h2>Qué datos se eliminan</h2>
+                    <p>Al eliminar tu cuenta de Qpro se eliminan de forma permanente:</p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Cuenta de usuario y credenciales de acceso.</li>
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Perfil del negocio (rubro, modalidad de arriendo o retención y montos).</li>
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Catálogo de servicios propios.</li>
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Clientes ingresados por el usuario, con su ficha e historial.</li>
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Cupos, citas y registros de inasistencias (no-shows).</li>
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Packs de sesiones prepagadas y sus saldos.</li>
+                        <li><i class="fas fa-trash" aria-hidden="true"></i> Registros de caja del día: cobros, gastos y descuentos.</li>
+                    </ul>
+                    <p>
+                        Es posible que conservemos información mínima cuando exista una obligación legal o sea estrictamente necesario
+                        para resolver disputas o prevenir fraude, en los términos permitidos por la ley.
+                    </p>
+                </section>
+
+                <section id="suscripciones" class="legal-section">
+                    <h2>Importante: suscripciones activas en Google Play o App Store</h2>
+                    <p>
+                        La eliminación de la cuenta en Qpro <strong>no cancela automáticamente</strong> una suscripción activa
+                        contratada a través de <strong>Google Play</strong> o <strong>App Store</strong>.
+                    </p>
+                    <p>
+                        Si tienes una suscripción activa, debes cancelarla desde los ajustes de suscripciones de tu tienda:
+                    </p>
+                    <ul>
+                        <li><strong>Android (Google Play):</strong> Google Play &gt; Perfil &gt; Pagos y suscripciones &gt; Suscripciones.</li>
+                        <li><strong>iOS (App Store):</strong> Ajustes del iPhone &gt; tu nombre &gt; Suscripciones.</li>
+                    </ul>
+                    <p>
+                        Los cobros y la gestión de suscripciones son administrados por Google/Apple (y RevenueCat como gestor técnico),
+                        no por BGM Solutions directamente.
+                    </p>
+                </section>
+
+                <section id="contacto" class="legal-section">
+                    <h2>Contacto</h2>
+                    <p>Si necesitas ayuda con el proceso de eliminación, escríbenos a:</p>
+                    <ul>
+                        <li><strong>Correo:</strong> <a href="mailto:soporte@bgm-solutions.cl">soporte@bgm-solutions.cl</a></li>
+                        <li><strong>Responsable:</strong> BGM Solutions</li>
+                        <li><strong>Sitio web:</strong> <a href="https://bgm-solutions.cl">https://bgm-solutions.cl</a></li>
+                    </ul>
+                    <p>También puedes revisar nuestra <a href="/productos/qpro/privacidad">Política de Privacidad</a>.</p>
+                </section>
+            </article>
+        </div>
+    </section>
+
+    <Footer />
+    <ScrollTop />
+</Layout>
+
+<style>
+    .legal-hero {
+        width: 100%;
+        padding: 88px 0 56px;
+        background:
+            linear-gradient(rgba(9, 12, 16, 0.94), rgba(9, 12, 16, 0.98)),
+            radial-gradient(circle at 75% 20%, rgba(0, 212, 255, 0.1), transparent 45%);
+        border-bottom: 1px solid var(--card-border);
+    }
+    .legal-hero h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0 0 16px; color: #fff; }
+    .legal-lead { color: #b8c0ca; font-size: 1.05rem; line-height: 1.75; max-width: 860px; margin: 0 0 18px; }
+    .legal-lead strong { color: #e6e9ed; }
+    .legal-meta { display: flex; gap: 18px; flex-wrap: wrap; }
+    .legal-meta-item { color: #8b93a1; font-size: 0.88rem; }
+    .legal-meta-item i { color: var(--accent); margin-right: 8px; }
+    .legal-meta-item a { color: var(--accent); }
+
+    .legal-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 40px; align-items: start; }
+    .legal-toc { position: sticky; top: 92px; background: #11151c; border: 1px solid var(--card-border); border-radius: 10px; padding: 20px; }
+    .legal-toc-title { font-family: 'Ubuntu Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: #8b93a1; margin: 0 0 14px; }
+    .legal-toc nav { display: flex; flex-direction: column; gap: 8px; }
+    .legal-toc a { color: #aab2bd; font-size: 0.86rem; line-height: 1.45; padding: 4px 0; transition: color 0.2s; }
+    .legal-toc a:hover { color: var(--accent); }
+
+    .legal-content { min-width: 0; }
+    .legal-notice { display: flex; gap: 14px; background: rgba(0, 212, 255, 0.06); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 10px; padding: 18px 20px; margin-bottom: 28px; }
+    .legal-notice i { color: var(--accent); margin-top: 4px; }
+    .legal-notice p { margin: 0; color: #cfd6df; line-height: 1.75; font-size: 0.95rem; }
+
+    .legal-section { padding: 28px 0; border-bottom: 1px solid #1f2630; }
+    .legal-section:last-child { border-bottom: none; padding-bottom: 0; }
+    .legal-section h2 { color: #fff; font-size: 1.45rem; margin: 0 0 14px; line-height: 1.3; }
+    .legal-section p { color: #b8c0ca; line-height: 1.8; margin: 0 0 14px; font-size: 0.96rem; }
+    .legal-section ul, .legal-section ol { margin: 0 0 14px; padding-left: 20px; color: #b8c0ca; line-height: 1.8; font-size: 0.96rem; }
+    .legal-section li { margin-bottom: 8px; }
+    .legal-section a { color: var(--accent); }
+    .legal-section strong { color: #e6e9ed; }
+
+    .steps { list-style: none; padding: 0; margin: 20px 0; display: flex; flex-direction: column; gap: 14px; }
+    .steps li { display: flex; gap: 14px; align-items: flex-start; background: #11151c; border: 1px solid #232a35; border-radius: 10px; padding: 16px; margin: 0; }
+    .step-num {
+        width: 30px; height: 30px; border-radius: 8px; background: rgba(0,212,255,0.12); border: 1px solid rgba(0,212,255,0.3);
+        color: var(--accent); display: flex; align-items: center; justify-content: center;
+        font-family: 'Ubuntu Mono', monospace; font-weight: 700; flex-shrink: 0;
+    }
+    .steps strong { display: block; color: #fff; margin-bottom: 4px; }
+    .steps span { display: block; color: #aab2bd; font-size: 0.9rem; line-height: 1.6; }
+
+    .legal-note {
+        display: flex; gap: 10px; align-items: flex-start;
+        background: rgba(255, 180, 84, 0.06); border: 1px solid rgba(255, 180, 84, 0.25);
+        border-radius: 8px; padding: 14px 16px; color: #d7c9ad; font-size: 0.9rem;
+    }
+    .legal-note i { color: #ffb454; margin-top: 3px; }
+
+    .mail-card { background: #11151c; border: 1px solid #232a35; border-radius: 10px; overflow: hidden; margin: 18px 0; }
+    .mail-row { display: flex; gap: 16px; padding: 14px 18px; border-bottom: 1px solid #232a35; align-items: flex-start; }
+    .mail-row:last-child { border-bottom: none; }
+    .mail-label { min-width: 70px; font-family: 'Ubuntu Mono', monospace; font-size: 0.78rem; color: #8b93a1; text-transform: uppercase; padding-top: 2px; }
+    .mail-value { color: #d7dce3; font-size: 0.94rem; line-height: 1.6; }
+    .mail-value code { background: #0c0f14; border: 1px solid #2b3a47; padding: 3px 8px; border-radius: 4px; color: #fff; font-size: 0.86rem; }
+    .mail-cta { margin-top: 6px; }
+    .mail-cta i { margin-right: 8px; }
+
+    .check-list { list-style: none; padding: 0; }
+    .check-list li { display: flex; gap: 12px; align-items: flex-start; }
+    .check-list i { color: #ff7b7b; margin-top: 5px; font-size: 0.82rem; }
+
+    @media (max-width: 960px) {
+        .legal-layout { grid-template-columns: 1fr; gap: 24px; }
+        .legal-toc { position: static; }
+    }
+    @media (max-width: 600px) {
+        .legal-hero { padding: 72px 0 44px; }
+        .legal-section { padding: 22px 0; }
+        .legal-notice { flex-direction: column; gap: 8px; }
+        .mail-row { flex-direction: column; gap: 6px; }
+        .mail-label { min-width: 0; }
+    }
+</style>
