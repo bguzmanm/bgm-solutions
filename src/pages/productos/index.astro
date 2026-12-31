@@ -16,7 +16,7 @@ import HeroProducts from "../../components/HeroProducts.astro";
         <div class="container">
             <div class="sec-head">
                 <h2>Nuestros productos</h2>
-                <p class="sub">Herramientas simples, útiles y listas para el terreno.</p>
+                <p class="sub">Herramientas simples, útiles y pensadas para resolver problemas reales.</p>
             </div>
 
             <div class="products-grid">
@@ -78,23 +78,36 @@ import HeroProducts from "../../components/HeroProducts.astro";
                     </div>
                 </article>
 
-                <article class="product-card product-card-soon">
+                <article class="product-card">
                     <div class="product-card-top">
-                        <div class="product-icon product-icon-muted">
-                            <i class="fas fa-flask" aria-hidden="true"></i>
+                        <div class="product-logo-wrap" style="display:flex;align-items:center;justify-content:center;">
+                            <!-- TODO: reemplazar por isotipo oficial de EduScout -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#00d4ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <circle cx="10.5" cy="10.5" r="5.5"></circle>
+                                <path d="M15.5 15.5 21 21"></path>
+                                <path d="M7.5 9.2 10.5 7.5l3 1.7-3 1.7-3-1.7Z"></path>
+                                <path d="M8.3 9.7v1.8c0 .8 1 1.5 2.2 1.5s2.2-.7 2.2-1.5V9.7"></path>
+                            </svg>
                         </div>
                         <div class="product-badges">
-                            <span class="badge badge-muted">En desarrollo</span>
+                            <span class="badge badge-accent">En producción</span>
+                            <span class="badge">Web</span>
+                            <span class="badge">Chile</span>
                         </div>
                     </div>
-                    <p class="product-eyebrow">Más productos en camino</p>
-                    <h2 class="product-name">Próximamente</h2>
+                    <p class="product-eyebrow">Plataforma web para educación superior</p>
+                    <h2 class="product-name">EduScout</h2>
                     <p class="product-desc">
-                        Estamos construyendo nuevas herramientas enfocadas en productividad y operación
-                        para PyMEs chilenas. Si tienes una necesidad específica, conversemos.
+                        Agregador centralizado de ofertas académicas y docentes en universidades e institutos de Chile. Pensada para profesionales que buscan su próximo cargo sin recorrer decenas de portales.
                     </p>
+                    <ul class="product-highlights">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Ofertas académicas centralizadas y actualizadas</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Búsqueda ágil por institución, área y modalidad</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Plataforma activa con tráfico orgánico real</li>
+                    </ul>
                     <div class="product-actions">
-                        <a href="mailto:ventas@bgm-solutions.cl" class="btn-secondary">Proponer una idea</a>
+                        <a href="https://eduscout.cl" class="btn-primary" target="_blank" rel="noopener noreferrer">Ver EduScout</a>
+                        <span class="product-note">Disponible en eduscout.cl</span>
                     </div>
                 </article>
             </div>
