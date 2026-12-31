@@ -1937,3 +1937,204 @@ a {
 	line-height: 1;
 	margin-bottom: 8px;
 }
+
+/* ===== Página Productos ===== */
+.prod-hero {
+	--ds-panel: #11151c;
+	--ds-inset: #0c0f14;
+	--ds-line: #232a35;
+	--ds-muted: #8b93a1;
+	--ds-text: #e6e9ed;
+	--ds-good: #2dd4a7;
+	width: 100%;
+	padding: 96px 0 88px;
+	background:
+		linear-gradient(rgba(9, 12, 16, 0.92), rgba(9, 12, 16, 0.97)),
+		radial-gradient(circle at 75% 20%, rgba(255, 151, 56, 0.1), transparent 45%),
+		radial-gradient(circle at 20% 80%, rgba(0, 212, 255, 0.08), transparent 40%);
+	background-color: #0a0d11;
+	border-bottom: 1px solid var(--card-border);
+}
+
+.prod-hero-inner {
+	display: grid;
+	grid-template-columns: 1.05fr 0.95fr;
+	gap: 64px;
+	align-items: center;
+}
+
+.prod-hero-copy h1 {
+	font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+	line-height: 1.15;
+	text-align: left;
+	margin-bottom: 18px;
+}
+
+.prod-hero-copy .hero-subtitle {
+	text-align: left;
+	margin-left: 0;
+	font-size: 1.1rem;
+}
+
+/* Panel catálogo */
+.prod-panel {
+	background: var(--ds-panel);
+	border: 1px solid var(--ds-line);
+	border-radius: 12px;
+	padding: 22px;
+	box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+	animation: ds-rise 0.8s ease-out both;
+	font-family: 'Ubuntu Mono', monospace;
+}
+
+.prod-panel-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 0.8rem;
+	color: var(--ds-muted);
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	margin-bottom: 16px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--ds-line);
+}
+
+.prod-live {
+	color: #ff9738;
+	font-size: 0.72rem;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.prod-live i {
+	font-size: 0.45rem;
+	animation: ds-pulse 1.8s ease-in-out infinite;
+}
+
+.prod-log {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: 18px;
+}
+
+.prod-log-line {
+	margin: 0;
+	font-size: 0.85rem;
+	color: #cfd6de;
+	opacity: 0;
+	animation: ds-rise 0.4s ease-out forwards;
+	animation-delay: var(--d, 0s);
+}
+
+.prod-ok { color: #ff9738; font-weight: bold; margin-right: 6px; }
+.prod-info { color: var(--accent); font-weight: bold; margin-right: 6px; }
+
+.prod-cursor { margin-top: 14px; margin-bottom: 0; }
+.prod-cursor-bar {
+	display: inline-block;
+	width: 9px;
+	height: 1.05em;
+	background: #ff9738;
+	vertical-align: text-bottom;
+	animation: dev-blink 1s step-end infinite;
+}
+
+.prod-apps {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.prod-app {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 14px;
+	background: var(--ds-inset);
+	border: 1px solid var(--ds-line);
+	border-radius: 8px;
+	text-decoration: none;
+	color: inherit;
+	transition: border-color 0.2s, background 0.2s;
+}
+.prod-app:hover {
+	border-color: rgba(255, 151, 56, 0.4);
+	background: #10151c;
+}
+
+.prod-app-icon {
+	width: 40px;
+	height: 40px;
+	border-radius: 8px;
+	background: #1a2029;
+	border: 1px solid #2d3542;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	overflow: hidden;
+}
+.prod-app-icon img {
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+	display: block;
+}
+
+.prod-app-meta { flex: 1; min-width: 0; }
+.prod-app-meta strong {
+	display: block;
+	color: #fff;
+	font-size: 0.9rem;
+	font-family: 'Ubuntu', sans-serif;
+}
+.prod-app-meta span {
+	display: block;
+	color: var(--ds-muted);
+	font-size: 0.72rem;
+	margin-top: 2px;
+}
+
+.prod-app-status {
+	font-size: 0.65rem;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	color: var(--ds-muted);
+	padding: 4px 8px;
+	border: 1px solid #2d3542;
+	border-radius: 999px;
+	white-space: nowrap;
+}
+.prod-app-status-new {
+	color: #ff9738;
+	border-color: rgba(255, 151, 56, 0.35);
+	background: rgba(255, 151, 56, 0.08);
+}
+
+.prod-hero a:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+	.prod-hero-inner {
+		grid-template-columns: 1fr;
+		gap: 40px;
+	}
+	.prod-hero { padding: 72px 0 64px; }
+}
+
+@media (max-width: 620px) {
+	.prod-app { flex-wrap: wrap; }
+	.prod-app-status { margin-left: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.prod-panel, .prod-log-line, .prod-live i, .prod-cursor-bar {
+		animation: none !important;
+	}
+	.prod-log-line { opacity: 1; }
+}
